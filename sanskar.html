@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="षोडश संस्कार — पारस्कर गृह्यसूत्र और मनुस्मृति से प्रमाणित काल, विधि और वर्ण-व्यवस्था; प्रत्येक तथ्य के साथ सूत्र और अध्याय का स्रोत">
+    <title>षोडश संस्कार — शास्त्रीय विधि | BrahmTatva</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='90' fill='%23FF9933'>ॐ</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        :root {
+            --bm-bg: #f8f2e4;
+            --bm-panel: #fffdf6;
+            --bm-panel2: #f4ecd9;
+            --bm-gold: #8a6d1f;
+            --bm-gold-soft: #8f1d2c;
+            --bm-red: #a3112a;
+            --bm-red-bright: #d21f3c;
+            --bm-text: #38291a;
+            --bm-muted: #7d6b52;
+            --bm-line: rgba(138, 109, 31, 0.35);
+        }
+        body { background: var(--bm-bg); color: var(--bm-text); }
+
+        .bm-hero {
+            background:
+                radial-gradient(ellipse at 50% -20%, rgba(163, 17, 42, 0.35), transparent 60%),
+                linear-gradient(180deg, #000000 0%, #12060b 55%, #f8f2e4 100%);
+            text-align: center;
+            padding: 3.5rem 1.5rem 2.8rem;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--bm-line);
+        }
+        .bm-hero .hero-om {
+            display: inline-block;
+            font-size: 2.4rem;
+            color: var(--bm-gold);
+            text-shadow: 0 0 26px rgba(212, 175, 55, 0.65);
+            margin-bottom: 0.5rem;
+        }
+        .bm-hero h1 {
+            font-family: var(--font-sanskrit, serif);
+            font-size: 2.4rem;
+            color: #f5eeda;
+            margin: 0.2rem 0 0.6rem;
+            letter-spacing: 0.5px;
+        }
+        .bm-hero .hero-sub {
+            color: #f2d9a0;
+            font-size: 1.02rem;
+            max-width: 720px;
+            margin: 0 auto;
+            line-height: 1.75;
+        }
+        .bm-hero .hero-divider {
+            width: 140px; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--bm-gold), transparent);
+            margin: 1.3rem auto 0;
+        }
+
+        main.container { max-width: 920px; }
+
+        .bm-notice {
+            background: rgba(138, 109, 31, 0.08);
+            border: 1px solid var(--bm-line);
+            border-left: 3px solid var(--bm-gold);
+            border-radius: 10px;
+            padding: 0.9rem 1.1rem;
+            font-size: 0.92rem;
+            color: var(--bm-muted);
+            line-height: 1.7;
+            margin: 1.6rem 0 0.4rem;
+        }
+
+        .bm-section {
+            background: var(--bm-panel);
+            border: 1px solid var(--bm-line);
+            border-radius: 16px;
+            padding: 1.8rem 1.6rem;
+            margin: 1.8rem 0;
+            box-shadow: 0 8px 24px rgba(90, 60, 20, 0.12);
+        }
+        .bm-section.kali { border-color: rgba(210, 31, 60, 0.30); }
+        .bm-section h2 {
+            font-family: var(--font-sanskrit, serif);
+            color: var(--bm-gold);
+            font-size: 1.7rem;
+            margin: 0 0 0.3rem;
+        }
+        .bm-section.kali h2 { color: var(--bm-red-bright); }
+        .bm-section h2 .h2-sub {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--bm-muted);
+            font-family: inherit;
+            margin-top: 0.25rem;
+        }
+        .bm-section h3 {
+            color: var(--bm-gold-soft);
+            font-size: 1.15rem;
+            margin: 1.5rem 0 0.4rem;
+        }
+        .bm-section.kali h3 { color: #e98a9b; }
+        .bm-section p { line-height: 1.85; margin: 0.55rem 0; }
+        .bm-section ul { line-height: 1.85; padding-left: 1.3rem; margin: 0.5rem 0; }
+        .bm-section li { margin: 0.3rem 0; }
+
+        .bm-src {
+            display: inline-block;
+            font-size: 0.8rem;
+            color: var(--bm-gold);
+            background: rgba(138, 109, 31, 0.10);
+            border: 1px solid var(--bm-line);
+            border-radius: 999px;
+            padding: 0.1rem 0.65rem;
+            margin: 0.15rem 0.2rem 0.15rem 0;
+            white-space: nowrap;
+        }
+        .kali .bm-src { color: #ef9aa9; border-color: rgba(210,31,60,0.30); background: rgba(210,31,60,0.10); }
+
+        .bm-verse {
+            background: var(--bm-panel2);
+            border-left: 3px solid var(--bm-gold);
+            border-radius: 8px;
+            padding: 0.9rem 1.1rem;
+            margin: 0.8rem 0;
+            font-family: var(--font-sanskrit, serif);
+            font-size: 1.05rem;
+            line-height: 2.0;
+            color: #38291a;
+        }
+        .kali .bm-verse { border-left-color: var(--bm-red-bright); }
+        .bm-verse .v-src {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--bm-muted);
+            font-family: inherit;
+            margin-top: 0.4rem;
+        }
+
+        .bm-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem;
+            margin: 1.2rem 0 0.4rem;
+        }
+        .bm-fig {
+            background: var(--bm-panel2);
+            border: 1px solid var(--bm-line);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .bm-fig img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+            filter: saturate(1.05);
+        }
+        .bm-fig.tall img { height: 300px; }
+        .bm-fig.dog img { object-position: center 18%; }
+        .bm-fig.kaliart img { object-position: center 22%; }
+        .bm-fig figcaption {
+            padding: 0.65rem 0.8rem;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: var(--bm-text);
+        }
+        .bm-fig .credit {
+            display: block;
+            font-size: 0.72rem;
+            color: var(--bm-muted);
+            margin-top: 0.3rem;
+            line-height: 1.5;
+        }
+        .bm-fig .credit a { color: var(--bm-gold); word-break: break-all; }
+
+        .bm-sources {
+            background: var(--bm-panel);
+            border: 1px solid var(--bm-line);
+            border-radius: 16px;
+            padding: 1.6rem 1.5rem;
+            margin: 1.8rem 0 2.4rem;
+            font-size: 0.92rem;
+        }
+        .bm-sources h2 { color: var(--bm-gold); font-size: 1.3rem; margin: 0 0 0.8rem; }
+        .bm-sources ol { padding-left: 1.3rem; line-height: 1.9; color: var(--bm-text); }
+        .bm-sources a { color: var(--bm-gold); }
+
+        .bm-back {
+            display: inline-block;
+            margin: 0 0 2rem;
+            color: var(--bm-gold);
+            text-decoration: none;
+            border: 1px solid var(--bm-line);
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            font-size: 0.95rem;
+        }
+        .bm-back:hover { background: rgba(138,109,31,0.14); }
+
+            .sk-num {
+            display: inline-block;
+            min-width: 2rem; height: 2rem; line-height: 2rem;
+            text-align: center; border-radius: 50%;
+            background: var(--bm-red); color: #f7ead0;
+            font-size: 0.95rem; margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="om-symbol">ॐ</span>
+                <span class="logo-text">BrahmTatva</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">गृह</a>
+                <a href="panchang.html" class="nav-link">पंचांग</a>
+                <a href="pooja.html" class="nav-link">पूजा विधि</a>
+                <a href="mantra.html" class="nav-link">मंत्र संग्रह</a>
+                <a href="aarti.html" class="nav-link">आरती</a>
+                <a href="granth.html" class="nav-link">ग्रंथ</a>
+                <a href="kaal-bhairav.html" class="nav-link">काल भैरव</a>
+                <a href="maa-mahakali.html" class="nav-link">महाकाली</a>
+                <a href="sanskar.html" class="nav-link active">संस्कार</a>
+                <a href="about.html" class="nav-link">परिचय</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bm-hero">
+        <span class="hero-om">ॐ</span>
+        <h1>षोडश संस्कार</h1>
+        <p class="hero-sub">गर्भाधान से अन्त्येष्टि तक — पारस्कर गृह्यसूत्र (शुक्ल यजुर्वेद) और मनुस्मृति से प्रमाणित काल, विधि और वर्ण-व्यवस्था; प्रत्येक तथ्य के साथ काण्ड-कण्डिका-सूत्र और अध्याय-श्लोक का स्रोत</p>
+        <div class="hero-divider"></div>
+    </div>
+
+    <main class="container">
+
+        <div class="bm-notice">
+            यह खण्ड इस सीमित चरण में समीक्षा-स्थिति में है। यहाँ की सामग्री नीचे सूचीबद्ध प्रकाशित ग्रंथों और अनुवादों से संकलित है और हर तथ्य के साथ उसका स्रोत दिया गया है। किसी भी संस्कार का अनुष्ठान करने से पहले अपने कुल-पुरोहित या योग्य आचार्य का मार्गदर्शन लें।
+        </div>
+
+        <section class="bm-section">
+            <h2>संस्कार क्यों? <span class="h2-sub">मनुस्मृति का मूल प्रमाण</span></h2>
+            <p>मनुस्मृति कहती है — वेदोक्त पवित्र विधियों से गर्भाधान और अन्य संस्कार द्विजों के लिए किए जाने चाहिए; ये शरीर को पवित्र करते हैं और इस लोक तथा परलोक दोनों में शुद्धि देते हैं। <span class="bm-src">मनुस्मृति 2.26</span> गर्भाधान आदि होम, जातकर्म, चूडाकर्म और मौंजीबंधन (उपनयन) से माता-पिता से आई अशुद्धि नष्ट होती है — यही संस्कारों का धर्मशास्त्रीय आधार है। <span class="bm-src">मनुस्मृति 2.27</span></p>
+            <p>"षोडश" (सोलह) की गिनती बाद के संस्कार-ग्रंथों (संस्कार-प्रकाश आदि निबंध-परंपरा) की है; मूल गृह्य-सूत्रों में ये संस्कार विस्तार से तो हैं, पर सूची-गिनती सूत्र और निबंध में कुछ भिन्न मिलती है। <span class="bm-src">निबंध-परंपरा (माध्यमिक स्रोत)</span> यहाँ मूल प्रमाण के रूप में पारस्कर गृह्यसूत्र (शुक्ल यजुर्वेद) लिया गया है; अन्य सूत्रों (आश्वलायन, शाङ्खायन आदि) में विधि का हल्का अंतर संभव है। <span class="bm-src">पारस्कर गृह्यसूत्र, SBE 29</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>षोडश संस्कार — काल और विधि</h2>
+            <h3><span class="sk-num">१</span> गर्भाधान</h3>
+            <p><strong>काल:</strong> विवाह के पश्चात</p>
+            <p>गृह्य-सूत्र में विवाह के बाद का चतुर्थी-कर्म (चौथी रात की विधि) और ऋतु-गमन की विधि इसी संस्कार से जुड़ी बताई है। <span class="bm-src">पारस्कर गृह्यसूत्र 1.11.1–8</span> संतान-प्राप्ति में विलम्ब हो तो पुष्य नक्षत्र का प्रयोग बताया गया है। <span class="bm-src">पा.गृ. 1.13.1</span></p>
+            <h3><span class="sk-num">२</span> पुंसवन</h3>
+            <p><strong>काल:</strong> गर्भ का दूसरा या तीसरा महीना, गर्भ के चलने से पहले</p>
+            <p>उपवास और स्नान के बाद नये वस्त्र पहनकर न्यग्रोध (बरगद) की जड़ का चूर्ण जल के साथ दाहिनी नासिका में देने की विधि है; मंत्र वाजसनेयी संहिता के बताए गए हैं। <span class="bm-src">पा.गृ. 1.14.1–3; वाज.सं. 13.4, 31.17</span></p>
+            <h3><span class="sk-num">३</span> सीमन्तोन्नयन</h3>
+            <p><strong>काल:</strong> प्रथम गर्भ के छठे या आठवें महीने</p>
+            <p>तिल और मुद्ग का चरू पकाकर प्रजापति को बलि दी जाती है; उदुम्बर के फलों और शल्यक (साही) के काँटे से माता के केशों का सीमांत ऊपर की ओर किया जाता है, भूर्भुवः स्वः के साथ। <span class="bm-src">पा.गृ. 1.15.3–5</span></p>
+            <h3><span class="sk-num">४</span> जातकर्म</h3>
+            <p><strong>काल:</strong> जन्म के तुरंत बाद, नाभि-नाल कटने से पहले</p>
+            <p>नाभि-रज्जु के कटने से पहले मेधा-जनन — मधु और घृत सोने की छड़ी या अनामिका से — और दाहिने कान में आयुष्य-मंत्र का निनाद बताया है; सूतिकाग्नि की रक्षा की विधि भी इसी प्रकरण में है। <span class="bm-src">पा.गृ. 1.16.3–6, 1.16.23</span></p>
+            <h3><span class="sk-num">५</span> नामकरण</h3>
+            <p><strong>काल:</strong> दसवाँ दिन</p>
+            <p>पुत्र का नाम सम संख्या (दो या चार) अक्षरों का और कन्या का विषम अक्षरों का, 'आ' पर समाप्त — यह सूत्र की व्यवस्था है। <span class="bm-src">पा.गृ. 1.17.1–3</span> वर्णानुसार प्रत्यय — ब्राह्मण के 'शर्मा', क्षत्रिय के 'वर्मा', वैश्य के 'गुप्त' — भी सूत्र में ही है। <span class="bm-src">पा.गृ. 1.17.4; मनु 2.32</span></p>
+            <h3><span class="sk-num">६</span> निष्क्रमण</h3>
+            <p><strong>काल:</strong> चौथा महीना</p>
+            <p>चतुर्थ मास में बालक को बाहर निकालकर सूर्य-दर्शन कराया जाता है; मंत्र वाजसनेयी संहिता 36.24 का है। <span class="bm-src">पा.गृ. 1.17.5–6</span></p>
+            <h3><span class="sk-num">७</span> अन्नप्राशन</h3>
+            <p><strong>काल:</strong> छठा महीना</p>
+            <p>चरू पकाकर आज्यभाग और दो आज्याहुति के बाद बालक को नाना प्रकार का भोजन कराने की विधि है। <span class="bm-src">पा.गृ. 1.19.1–5</span></p>
+            <h3><span class="sk-num">८</span> चूडाकरण (मुंडन)</h3>
+            <p><strong>काल:</strong> पहला वर्ष या तीसरे वर्ष से पहले</p>
+            <p>सूत्र में केश-कर्तन की पूरी विधि — क्षुर, कुश, शल्यक-काँटा और मंत्रों सहित — प्रथम कांडिका में है। <span class="bm-src">पा.गृ. 2.1.1–16</span> मनुस्मृति भी यही काल कहती है — नीचे श्लोक देखें। <span class="bm-src">मनु 2.35</span></p>
+            <h3><span class="sk-num">९</span> कर्णवेध</h3>
+            
+            <p>यह संस्कार पारस्कर आदि प्रमुख गृह्य-सूत्रों में नहीं मिलता; यह परंपरा का प्रचलित संस्कार है, जिसका प्रमाणित सूत्र-स्रोत इस सीमित चरण में उपलब्ध नहीं है। <span class="bm-src">परंपरा (सूत्र-स्रोत अनुपलब्ध)</span></p>
+            <h3><span class="sk-num">१०</span> विद्यारम्भ (अक्षरारम्भ)</h3>
+            
+            <p>अक्षर-सीखने का यह संस्कार भी गृह्य-सूत्रों का नहीं, बाद की परंपरा का है; वैदिक विधि में अध्ययन-आरम्भ उपनयन के साथ जुड़ा वेदारम्भ है (नीचे)। <span class="bm-src">परंपरा (सूत्र-स्रोत अनुपलब्ध)</span></p>
+            <h3><span class="sk-num">११</span> वेदारम्भ</h3>
+            <p><strong>काल:</strong> उपनयन के अनन्तर</p>
+            <p>उपनयन के पश्चात वेद-अध्ययन आरम्भ की विधि — आचमन, प्राणायाम, सावित्री का उपदेश — द्वितीय काण्ड में विस्तार से है। <span class="bm-src">पा.गृ. 2.2–2.5</span></p>
+            <h3><span class="sk-num">१२</span> उपनयन (यज्ञोपवीत)</h3>
+            <p><strong>काल:</strong> गर्भ से ब्राह्मण 8 वर्ष, क्षत्रिय 11, वैश्य 12</p>
+            <p>सूत्र भी यही आयु कहता है — गर्भाधान से आठवें वर्ष ब्राह्मण का, ग्यारहवें क्षत्रिय (राजन्य) का, बारहवें वैश्य का उपनयन। <span class="bm-src">पा.गृ. 2.2.1–3; मनु 2.36</span> वस्त्र, मेखला और दण्ड की विधि सूत्र में है; सूर्य का अवलोकन करके आचार्य से उपदेश होता है। <span class="bm-src">पा.गृ. 2.2.7–15</span></p>
+            <h3><span class="sk-num">१३</span> केशान्त (गोदान)</h3>
+            <p><strong>काल:</strong> सोलहवाँ वर्ष</p>
+            <p>सोलह वर्ष की आयु में केशान्त — प्रथम दाढ़ी-केश का कर्तन — बताया है; विधि चूडाकरण-प्रकरण के साथ ही दी है। <span class="bm-src">पा.गृ. 2.1.3</span></p>
+            <h3><span class="sk-num">१४</span> समावर्तन (स्नातक)</h3>
+            <p><strong>काल:</strong> वेद-अध्ययन की समाप्ति पर</p>
+            <p>अध्ययन पूर्ण करके आचार्य को दक्षिणा देने और स्नान के साथ स्नातक होने की विधि समावर्तन-प्रकरण में है। <span class="bm-src">पा.गृ. 2.6.33–35</span></p>
+            <h3><span class="sk-num">१५</span> विवाह</h3>
+            <p><strong>काल:</strong> ब्रह्मचर्य के पश्चात</p>
+            <p>पाणिग्रहण, अग्नि-प्रदक्षिणा और उत्तर दिशा में सात पड़ाव (सप्तपदी) की विधि प्रथम काण्ड में है; 'सप्त पदानि सखा' — सातवाँ पड़ाव ही परम मैत्री की प्रतिज्ञा है। <span class="bm-src">पा.गृ. 1.4–1.6, 1.11</span></p>
+            <h3><span class="sk-num">१६</span> अन्त्येष्टि</h3>
+            
+            <p>दो वर्ष से छोटे बालक का दाह नहीं, समाधि बताई है; उपनीत का दाह गृह्याग्नि से, अन्य का सामान्य अग्नि से मौन रहकर; उदक-क्रिया की विधि तृतीय काण्ड में है। <span class="bm-src">पा.गृ. 3.10.2–13</span></p>
+
+        </section>
+
+        <section class="bm-section">
+            <h2>वर्णानुसार व्यवस्था <span class="h2-sub">ब्राह्मण, क्षत्रिय, वैश्य — जहाँ सूत्र भेद करता है</span></h2>
+            <h3>उपनयन की आयु</h3>
+            <div class="bm-verse">
+                गर्भाष्टमेऽब्दे कुर्वीत ब्राह्मणस्यौपनायनम् ।<br>
+                गर्भादेकादशे राज्ञो गर्भात् तु द्वादशे विशः ॥
+                <span class="v-src">मनुस्मृति 2.36 — ब्राह्मण का गर्भ से आठवें, क्षत्रिय का ग्यारहवें, वैश्य का बारहवें वर्ष (पारस्कर गृह्यसूत्र 2.2.1–3 भी यही)</span>
+            </div>
+            <h3>नाम की व्यवस्था</h3>
+            <div class="bm-verse">
+                शर्मवद् ब्राह्मणस्य स्याद् राज्ञो रक्षासमन्वितम् ।<br>
+                वैश्यस्य पुष्टिसंयुक्तं शूद्रस्य प्रेष्यसंयुतम् ॥
+                <span class="v-src">मनुस्मृति 2.32 — ब्राह्मण के नाम में मंगल-सूचक (शर्मन्), क्षत्रिय के रक्षा-सूचक (वर्मन्), वैश्य के पुष्टि-सूचक (गुप्त) प्रत्यय; पारस्कर 1.17.4 भी यही क्रम कहता है</span>
+            </div>
+            <h3>भिक्षा-वचन</h3>
+            <p>उपनीत ब्राह्मण भिक्षा में 'भवती' शब्द आरम्भ में, क्षत्रिय मध्य में और वैश्य अंत में रखे — यह व्यवस्था सूत्र और स्मृति दोनों में है। <span class="bm-src">पा.गृ. 2.5.2–4; मनु 2.49</span></p>
+            <h3>एक आवश्यक स्पष्टीकरण</h3>
+            <p>गृह्य-सूत्रों में ये संस्कार तीनों द्विज वर्णों के लिए विहित हैं; शूद्र के लिए विवाह आदि की व्यवस्था स्मृतियों में अलग ढंग से आती है। आज लोक-परंपरा में नामकरण, अन्नप्राशन, मुंडन और विवाह जैसे संस्कार सभी समुदाय अपनी-अपनी रीति से मनाते हैं — यह लोक-परंपरा है, सूत्र-विधान से भिन्न। <span class="bm-src">लोक-परंपरा (माध्यमिक स्रोत)</span></p>
+        </section>
+
+        <section class="bm-sources">
+            <h2>स्रोत सूची</h2>
+            <ol>
+                <li>पारस्कर गृह्यसूत्र (शुक्ल यजुर्वेद) — काण्ड 1–3, कण्डिका और सूत्र-संख्या सहित; अंग्रेजी अनुवाद: Hermann Oldenberg, <em>Sacred Books of the East</em>, खंड 29 (1886) — सार्वजनिक अधिक्षेत्र (sacred-texts.com)।</li>
+                <li>मनुस्मृति — श्लोक 2.26–27, 2.32, 2.35–36, 2.49; अंग्रेजी अनुवाद: G. Bühler, <em>SBE</em> 25 (1886) — सार्वजनिक अधिक्षेत्र (sacred-texts.com); देवनागरी पाठ मेधातिथि-टीका संस्करण (wisdomlib.org) से सत्यापित।</li>
+                <li>षोडश संस्कारों की गिनती — बाद की निबंध-परंपरा (संस्कार-प्रकाश आदि); माध्यमिक स्रोत के रूप में।</li>
+                <li>कर्णवेध और विद्यारम्भ — गृह्य-सूत्रों में अनुपलब्ध; केवल लोक-परंपरा के रूप में चिह्नित।</li>
+            </ol>
+        </section>
+
+        <a class="bm-back" href="index.html">← गृह पृष्ठ पर लौटें</a>
+    </main>
+
+    <footer class="footer">
+        <p>🙏 BrahmTatva – Digital Mandir 🙏</p>
+        <p>सनातन धर्म का ज्ञान, भक्ति का मार्ग</p>
+        <p class="footer-mantra">ॐ शान्तिः शान्तिः शान्तिः</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
