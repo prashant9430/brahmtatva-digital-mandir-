@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="षोडश संस्कार — पारस्कर गृह्यसूत्र और मनुस्मृति से प्रमाणित काल, विधि और वर्ण-व्यवस्था; प्रत्येक तथ्य के साथ सूत्र और अध्याय का स्रोत">
+    <title>तंत्र-मार्ग — शास्त्रीय परिचय | BrahmTatva</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='90' fill='%23FF9933'>ॐ</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        :root {
+            --bm-bg: #f8f2e4;
+            --bm-panel: #fffdf6;
+            --bm-panel2: #f4ecd9;
+            --bm-gold: #8a6d1f;
+            --bm-gold-soft: #8f1d2c;
+            --bm-red: #a3112a;
+            --bm-red-bright: #d21f3c;
+            --bm-text: #38291a;
+            --bm-muted: #7d6b52;
+            --bm-line: rgba(138, 109, 31, 0.35);
+        }
+        body { background: var(--bm-bg); color: var(--bm-text); }
+
+        .bm-hero {
+            background:
+                radial-gradient(ellipse at 50% -20%, rgba(163, 17, 42, 0.35), transparent 60%),
+                linear-gradient(180deg, #4a0d16 0%, #6d1522 55%, #f8f2e4 100%);
+            text-align: center;
+            padding: 3.5rem 1.5rem 2.8rem;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--bm-line);
+        }
+        .bm-hero .hero-om {
+            display: inline-block;
+            font-size: 2.4rem;
+            color: #e8cf7a;
+            text-shadow: 0 0 26px rgba(212, 175, 55, 0.65);
+            margin-bottom: 0.5rem;
+        }
+        .bm-hero h1 {
+            font-family: var(--font-sanskrit, serif);
+            font-size: 2.4rem;
+            color: #f5eeda;
+            margin: 0.2rem 0 0.6rem;
+            letter-spacing: 0.5px;
+        }
+        .bm-hero .hero-sub {
+            color: #f2d9a0;
+            font-size: 1.02rem;
+            max-width: 720px;
+            margin: 0 auto;
+            line-height: 1.75;
+        }
+        .bm-hero .hero-divider {
+            width: 140px; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--bm-gold), transparent);
+            margin: 1.3rem auto 0;
+        }
+
+        main.container { max-width: 920px; }
+
+        .bm-notice {
+            background: rgba(138, 109, 31, 0.08);
+            border: 1px solid var(--bm-line);
+            border-left: 3px solid var(--bm-gold);
+            border-radius: 10px;
+            padding: 0.9rem 1.1rem;
+            font-size: 0.92rem;
+            color: var(--bm-muted);
+            line-height: 1.7;
+            margin: 1.6rem 0 0.4rem;
+        }
+
+        .bm-section {
+            background: var(--bm-panel);
+            border: 1px solid var(--bm-line);
+            border-radius: 16px;
+            padding: 1.8rem 1.6rem;
+            margin: 1.8rem 0;
+            box-shadow: 0 8px 24px rgba(90, 60, 20, 0.12);
+        }
+        .bm-section.kali { border-color: rgba(210, 31, 60, 0.30); }
+        .bm-section h2 {
+            font-family: var(--font-sanskrit, serif);
+            color: var(--bm-gold);
+            font-size: 1.7rem;
+            margin: 0 0 0.3rem;
+        }
+        .bm-section.kali h2 { color: var(--bm-red-bright); }
+        .bm-section h2 .h2-sub {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--bm-muted);
+            font-family: inherit;
+            margin-top: 0.25rem;
+        }
+        .bm-section h3 {
+            color: var(--bm-gold-soft);
+            font-size: 1.15rem;
+            margin: 1.5rem 0 0.4rem;
+        }
+        .bm-section.kali h3 { color: #e98a9b; }
+        .bm-section p { line-height: 1.85; margin: 0.55rem 0; }
+        .bm-section ul { line-height: 1.85; padding-left: 1.3rem; margin: 0.5rem 0; }
+        .bm-section li { margin: 0.3rem 0; }
+
+        .bm-src {
+            display: inline-block;
+            font-size: 0.8rem;
+            color: var(--bm-gold);
+            background: rgba(138, 109, 31, 0.10);
+            border: 1px solid var(--bm-line);
+            border-radius: 999px;
+            padding: 0.1rem 0.65rem;
+            margin: 0.15rem 0.2rem 0.15rem 0;
+            white-space: nowrap;
+        }
+        .kali .bm-src { color: #ef9aa9; border-color: rgba(210,31,60,0.30); background: rgba(210,31,60,0.10); }
+
+        .bm-verse {
+            background: var(--bm-panel2);
+            border-left: 3px solid var(--bm-gold);
+            border-radius: 8px;
+            padding: 0.9rem 1.1rem;
+            margin: 0.8rem 0;
+            font-family: var(--font-sanskrit, serif);
+            font-size: 1.05rem;
+            line-height: 2.0;
+            color: #38291a;
+        }
+        .kali .bm-verse { border-left-color: var(--bm-red-bright); }
+        .bm-verse .v-src {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--bm-muted);
+            font-family: inherit;
+            margin-top: 0.4rem;
+        }
+
+        .bm-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem;
+            margin: 1.2rem 0 0.4rem;
+        }
+        .bm-fig {
+            background: var(--bm-panel2);
+            border: 1px solid var(--bm-line);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .bm-fig img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+            filter: saturate(1.05);
+        }
+        .bm-fig.tall img { height: 300px; }
+        .bm-fig.dog img { object-position: center 18%; }
+        .bm-fig.kaliart img { object-position: center 22%; }
+        .bm-fig figcaption {
+            padding: 0.65rem 0.8rem;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: var(--bm-text);
+        }
+        .bm-fig .credit {
+            display: block;
+            font-size: 0.72rem;
+            color: var(--bm-muted);
+            margin-top: 0.3rem;
+            line-height: 1.5;
+        }
+        .bm-fig .credit a { color: var(--bm-gold); word-break: break-all; }
+
+        .bm-sources {
+            background: var(--bm-panel);
+            border: 1px solid var(--bm-line);
+            border-radius: 16px;
+            padding: 1.6rem 1.5rem;
+            margin: 1.8rem 0 2.4rem;
+            font-size: 0.92rem;
+        }
+        .bm-sources h2 { color: var(--bm-gold); font-size: 1.3rem; margin: 0 0 0.8rem; }
+        .bm-sources ol { padding-left: 1.3rem; line-height: 1.9; color: var(--bm-text); }
+        .bm-sources a { color: var(--bm-gold); }
+
+        .bm-back {
+            display: inline-block;
+            margin: 0 0 2rem;
+            color: var(--bm-gold);
+            text-decoration: none;
+            border: 1px solid var(--bm-line);
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            font-size: 0.95rem;
+        }
+        .bm-back:hover { background: rgba(138,109,31,0.14); }
+
+            .sk-num {
+            display: inline-block;
+            min-width: 2rem; height: 2rem; line-height: 2rem;
+            text-align: center; border-radius: 50%;
+            background: var(--bm-red); color: #f7ead0;
+            font-size: 0.95rem; margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="om-symbol">ॐ</span>
+                <span class="logo-text">BrahmTatva</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">गृह</a>
+                <a href="panchang.html" class="nav-link">पंचांग</a>
+                <a href="pooja.html" class="nav-link">पूजा विधि</a>
+                <a href="mantra.html" class="nav-link">मंत्र संग्रह</a>
+                <a href="aarti.html" class="nav-link">आरती</a>
+                <a href="granth.html" class="nav-link">ग्रंथ</a>
+                <a href="kaal-bhairav.html" class="nav-link">काल भैरव</a>
+                <a href="maa-mahakali.html" class="nav-link">महाकाली</a>
+                <a href="sanskar.html" class="nav-link">संस्कार</a>
+                <a href="tantra.html" class="nav-link active">तंत्र</a>
+                <a href="about.html" class="nav-link">परिचय</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bm-hero">
+        <span class="hero-om">ॐ</span>
+        <h1>तंत्र-मार्ग</h1>
+        <p class="hero-sub">शिव-शक्ति की साधना-विद्या — कुलार्णव तंत्र और महानिर्वाण तंत्र से प्रमाणित: मार्ग क्या है, कलियुग में प्रासंगिकता, साधक के भाव, सात आचार, दीक्षा और पंचतत्त्व; प्रत्येक तथ्य के साथ स्रोत</p>
+        <div class="hero-divider"></div>
+    </div>
+
+    <main class="container">
+
+        <div class="bm-notice">
+            यह खण्ड इस सीमित चरण में समीक्षा-स्थिति में है। यहाँ केवल वही लिखा गया है जो प्रकाशित ग्रंथों में स्पष्ट कहा है, स्रोत सहित। साधना की कोई चरण-दर-चरण विधि हमने स्वयं नहीं बनाई है और रहस्य-प्रयोग की क्रिया-विवरण जानबूझकर नहीं दी गई है — तांत्रिक साधना शास्त्रोक्त रूप से योग्य गुरु के मार्गदर्शन में ही होती है।
+        </div>
+
+        <section class="bm-section">
+            <h2>तंत्र क्या है? <span class="h2-sub">शास्त्र का अपना कथन</span></h2>
+            <p>महानिर्वाण तंत्र के प्रारम्भ में स्वयं देवी पार्वती कहती हैं — कृतयुग में वेदोक्त यज्ञ-तप से, त्रेता में स्मृतियों से और द्वापर में संहिताओं से मनुष्यों का कल्याण हुआ; कलियुग में वेद प्रभावहीन हो गये हैं और स्मृतियाँ विस्मृत हो रही हैं। इसी पृष्ठभूमि पर शिव ने मनुष्यों के भोग और मोक्ष — दोनों — के लिए तंत्र रूपी आगम-निगम शास्त्र प्रकट किये, जिनमें मंत्र, यंत्र और देवी-देवताओं की साधना-विधि है। <span class="bm-src">महानिर्वाण तंत्र 1.17–33, 1.50–52</span></p>
+            <p>कुलार्णव तंत्र में शिव कहते हैं — "ज्ञान-दण्ड से वेद और आगम के महासागर का मंथन कर मैंने, सार जानने वाले ने, कुल-धर्म निकाला।" <span class="bm-src">कुलार्णव तंत्र 2.10</span> अर्थात् इस शास्त्र की दृष्टि में तंत्र वेद से अलग या विरुद्ध नहीं, वेद-आगम का सार है — "शास्त्र वेदात्मक भी है और विधि-कौलात्मक भी।" <span class="bm-src">कुलार्णव तंत्र (तांत्रिक टेक्स्ट्स संस्करण 2.85 — आवलोन भूमिका में उद्धृत)</span></p>
+            <p>आचार्य वुडरॉफ (आर्थर आवलोन) अपने प्रकाशित ग्रंथ में लिखते हैं कि तंत्र शास्त्र मूलतः साधना-शास्त्र है — उपासना की विधि-विज्ञान; पश्चिम में इसके बारे में फैली धारणा इसका अपूर्ण चित्र है। <span class="bm-src">Shakti and Shâkta, अध्याय 5 (Woodroffe, 1918 — सार्वजनिक अधिक्षेत्र)</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>कलियुग में प्रासंगिकता और अधिकार</h2>
+            <p>महानिर्वाण तंत्र कहता है — कलियुग में पाँच वर्ण माने गये: ब्राह्मण, क्षत्रिय, वैश्य, शूद्र और सामान्य; इनके दो ही आश्रम रहे। <span class="bm-src">महानिर्वाण तंत्र 8.4–6</span> शूद्र और सामान्य वर्ण के लोग आगम-घोषित विधियों से अनुष्ठान कर सकते हैं और उनसे अभीष्ट फल पाते हैं। <span class="bm-src">महानिर्वाण तंत्र 8.80</span></p>
+            <p>"कलियुग में तंत्र-विधि से किए गये अनुष्ठान भोग और मोक्ष दोनों का फल देते हैं।" गायत्री-मंत्र का अधिकार द्विजों को है — ब्राह्मण तारा (ॐ) पूर्वक, क्षत्रिय कमला-वीज और वैश्य वाग्भव-वीज पूर्वक सावित्री का जप करें। <span class="bm-src">महानिर्वाण तंत्र 8.84–88</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>साधक के तीन भाव — पशु, वीर, दिव्य</h2>
+            <p>तंत्र-शास्त्र साधक को उसकी अभिलाषा और योग्यता के अनुसार तीन भावों में बाँटता है। पशु-भाव का साधक बाह्य बंधनों से बँधा होता है — शास्त्र कहता है वह स्वयं पत्र, पुष्प, फल और जल एकत्र करे और शूद्र को देखे न स्त्री का स्मरण करे (अत्यन्त संयम); दिव्य-भाव का साधक लगभग देव-तुल्य, सदा शुद्ध-चित्त और सर्व-सम होता है; मध्य में वीर-भाव है। <span class="bm-src">महानिर्वाण तंत्र 1.50–56</span></p>
+            <p>वुडरॉफ के प्रकाशित ग्रंथ में यही विभाग तामसिक (पश्वाचार), राजसिक (वीराचार) और सात्त्विक (दिव्याचार) साधना के रूप में आता है — हर भाव के लिए शास्त्र ने उपयुक्त साधना अलग बताई है; मुख्य तीन भावों के अतिरिक्त गौण भेद भी बताये गये हैं (विभव-पशु, विभव-वीर, मंत्रसिद्ध-वीर आदि)। <span class="bm-src">Shakti and Shâkta, अध्याय 27 (Woodroffe, 1918 — सार्वजनिक अधिक्षेत्र)</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>आचारों का क्रम <span class="h2-sub">कुलार्णव तंत्र का प्रत्यक्ष प्रमाण</span></h2>
+            <p>कुलार्णव तंत्र के द्वितीय उल्लास में सात आचारों का आरोही क्रम स्वयं शिव कहते हैं —</p>
+            <p><em>"सर्वेभ्यश्चोत्तमा वेदा वेदेभ्यो वैष्णवं परम् । वैष्णवादुत्तमं शैवं शैवाद्दक्षिणमुत्तमम् ॥७॥ दक्षिणादुत्तमं वामं वामात् सिद्धान्तमुत्तमम् । सिद्धान्तादुत्तमं कौलं कौलात् परतरं न हि ॥८॥"</em> <span class="bm-src">कुलार्णव तंत्र 2.7–8</span></p>
+            <p>अर्थात् — सबसे ऊपर वेद(ाचार); उससे ऊपर वैष्णवाचार; उससे ऊपर शैवाचार; उससे ऊपर दक्षिणाचार; उससे ऊपर वामाचार; उससे ऊपर सिद्धान्ताचार; और सबसे ऊपर कौलाचार — कौल से परे कुछ नहीं।</p>
+            <p>इन आचारों का सामान्य स्वरूप, वुडरॉफ की प्रकाशित (सार्वजनिक अधिक्षेत्र) व्याख्याओं के अनुसार — वेदाचार में वैदिक कर्म-विधि प्रधान; वैष्णवाचार में भक्ति प्रधान; शैवाचार में ध्यान और ज्ञान प्रधान — ये तीन साधारण (पशु) साधक की अवस्थाएँ हैं। दक्षिणाचार में कर्म, भक्ति और ज्ञान का समन्वय होता है; वामाचार प्रवृत्ति से निवृत्ति की ओर मुड़ा मार्ग है — ये दोनों वीर-अधिकार की अवस्थाएँ हैं। सिद्धान्ताचार में तत्त्व-निश्चय होता है और कौलाचार परम गूढ़, दिव्य-अधिकार की पराकाष्ठा है। <span class="bm-src">कुलार्णव तंत्र 2.7–8 की व्याख्या — Avalon/Woodroffe प्रकाशित रचनाएँ (माध्यमिक, PD); ग्रंथों में आचार-परिभाषाएँ विकेंद्रित हैं</span></p>
+            <p>कौल-धर्म की महिमा पर शिव कहते हैं — "जैसे हाथी के पद-चिह्न में सब प्राणियों के पद-चिह्न समा जाते हैं, वैसे सभी दर्शन कुल में समा जाते हैं।" <span class="bm-src">कुलार्णव तंत्र 2.13</span> "योगी भोगी नहीं हो सकता और भोगी योग नहीं जानता; कौल-मार्ग भोग और योग दोनों का स्वरूप है — इसीलिए सबसे अधिक है।" <span class="bm-src">कुलार्णव तंत्र 2.23</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>प्रवेश — दीक्षा और पूर्णाभिषेक</h2>
+            <p>तंत्र-मार्ग में प्रवेश गुरु से दीक्षा लेकर होता है। महानिर्वाण तंत्र में कौल-उपनयन की विधि है — गुरु शिष्य के दाहिने कान में तीन बार प्रणव, तीनों व्याहृतियाँ और सावित्री (गायत्री) कहता है और उसका अर्थ समझाता है। <span class="bm-src">महानिर्वाण तंत्र 9.210–228</span></p>
+            <p>पूर्णाभिषेक (पूर्ण दीक्षा) की विधि में गुरु पहले विघ्नेश की उपासना करता है; यदि गुरु स्वयं पूर्ण अनुष्ठान करने में सक्षम न हो तो दीक्षित कौलिक द्वारा कराने का विधान है। शिष्य गुरु का पूजन कर अनुज्ञा माँगता है — "इस शुभ पूर्णाभिषेक में अनुमति दें, ताकि आपकी कृपा से मेरा अनुष्ठान निर्विघ्न सिद्ध हो।" <span class="bm-src">महानिर्वाण तंत्र 10.113–114, 128–133</span></p>
+            <p>अधिकार का निर्णय गुरु ही करता है — कुलार्णव तंत्र स्पष्ट कहता है: "अनर्ह में कुल-ज्ञान कभी स्थिर नहीं रहता; इसलिए परीक्षा करके ही इसे कहना चाहिए।" और "जो समयाचार का पालन किए बिना कुल-ज्ञान कहे, वह गुरु भी पशु है और शिष्य भी।" <span class="bm-src">कुलार्णव तंत्र 2.36, 2.38</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>पंचतत्त्व — रहस्य-पूजा का शास्त्रीय परिचय</h2>
+            <p>महानिर्वाण तंत्र वीर-साधना के पाँच तत्त्व बताता है — मद्य, मांस, मत्स्य, मुद्रा और मैथुन। <span class="bm-src">महानिर्वाण तंत्र 1.58–59</span> शक्ति-पूजा में पंचतत्त्व के बिना पूजा निष्फल कही गई है। <span class="bm-src">महानिर्वाण तंत्र 5.23–24 (Woodroffe द्वारा उद्धृत)</span> इसी ग्रंथ में पाँचों तत्त्वों को पाँच भूतों से जोड़ा गया है। <span class="bm-src">महानिर्वाण तंत्र 7.103–111 (Woodroffe द्वारा उद्धृत)</span></p>
+            <p>महत्वपूर्ण शास्त्रीय सीमा — वुडरॉफ के प्रकाशित विश्लेषण के अनुसार इन तत्त्वों के तीन अर्थ हैं: प्रत्यक्ष (वीर-साधना में शाब्दिक), अनुकल्प (पशु-साधक के लिए प्रतिनिधि द्रव्य — मद्य के स्थान पर ब्राह्मण के लिए दूध, क्षत्रिय के लिए घी, वैश्य के लिए मधु, शूद्र के लिए चावल की मदिरा; मांस-मत्स्य के स्थान पर निर्धारित शाकाहारी प्रतिनिधि) और दिव्य (सांकेतिक — "मद्य" योग-ज्ञान का मद, "मैथुन" कुण्डलिनी-शक्ति का सहस्रार में परम-शिव से मिलन — योगिनी तंत्र के अनुसार)। अनुष्ठान-विहीन पान (पशुपान) शास्त्र में महापाप कहा गया है। <span class="bm-src">Shakti and Shâkta, अध्याय 27; योगिनी तंत्र अ. 6 (Woodroffe द्वारा उद्धृत) — दोनों PD</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>गोपनीयता — "रहस्य" का अर्थ</h2>
+            <p>कुलार्णव तंत्र कुल-धर्म को "गुह्य से भी गुह्यतर, सार से भी सार, कर्ण-कर्णी में आया हुआ" कहता है — अर्थात् यह परंपरा-गत और आचार्य-मुख से ही प्राप्य विद्या है। <span class="bm-src">कुलार्णव तंत्र 2.9</span> इसीलिए अयोग्य को कुल-ज्ञान न देने और आज्ञा-भंग न करने की कठोर चेतावनी दी गई है। <span class="bm-src">कुलार्णव तंत्र 2.36–38</span> आवलोन की भूमिका बताती है कि ग्रंथ स्वयं अपने रहस्य-पूजा वाले भाग को अदीक्षित के पठन से रोकता है — रहस्य-पूजा केवल उन्हीं के लिए है जिन्हें गुरु योग्य समझे और जो विधिवत दीक्षित हों। <span class="bm-src">कुलार्णव तंत्र, Avalon भूमिका (1917 — PD); ग्रंथ-उल्लेख 17.103</span></p>
+        </section>
+
+        <section class="bm-section">
+            <h2>आवश्यक स्पष्टीकरण</h2>
+            <p>इस पृष्ठ पर केवल ग्रंथ-कथन दिया गया है — किसी साधना की चरण-दर-चरण विधि हमने स्वयं नहीं लिखी है, और रहस्य-प्रयोगों का क्रिया-विवरण जानबूझकर छोड़ा गया है। आचारों की परिभाषाएँ ग्रंथों में विकेंद्रित हैं; ऊपर दी गई व्याख्या प्रकाशित सार्वजनिक-अधिक्षेत्र आचार्य-रचनाओं (Woodroffe/Avalon) पर आधारित है। वामाचार आदि की व्यावहारिक विधियों के विषय में अधिक विवरण केवल अप्रमाणित सामग्री से मिल सकता है — इसलिए इस पृष्ठ ने उसे शास्त्र-कथन तक सीमित रखा है। किसी भी साधना का आरम्भ योग्य गुरु के मार्गदर्शन के बिना न करें।</p>
+        </section>
+
+        <section class="bm-sources">
+            <h2>स्रोत सूची</h2>
+            <ol>
+                <li>कुलार्णव तंत्र — उल्लास 2 (श्लोक 7–10, 13, 23, 36–38, 77); संस्कृत पाठ: Tantrik Texts vol. 5, संपा. तारानाथ विद्यारत्न, भूमिका Arthur Avalon (1917) — सार्वजनिक अधिक्षेत्र (archive.org); e-text सत्यापन enjoylearningsanskrit.com से।</li>
+                <li>महानिर्वाण तंत्र — अध्याय 1 (श्लोक 17–33, 50–59), अध्याय 8 (4–6, 80, 84–88), अध्याय 9 (210–228), अध्याय 10 (113–153); अंग्रेजी अनुवाद: Arthur Avalon (Sir John Woodroffe), 1913 — सार्वजनिक अधिक्षेत्र (sacred-texts.com)।</li>
+                <li>Shakti and Shâkta — Arthur Avalon (Woodroffe), 1918 — अध्याय 5 (तंत्र और शाक्त धर्म), अध्याय 27 "The Pañcatattva (The Secret Ritual)" — सार्वजनिक अधिक्षेत्र (sacred-texts.com)।</li>
+                <li>योगिनी तंत्र अध्याय 6 — दिव्य-पंचतत्त्व के अर्थ; Woodroffe के उपर्युक्त ग्रंथ में उद्धृत (माध्यमिक स्रोत)।</li>
+            </ol>
+        </section>
+
+        <a class="bm-back" href="index.html">← गृह पृष्ठ पर लौटें</a>
+    </main>
+
+    <footer class="footer">
+        <p>🙏 BrahmTatva – Digital Mandir 🙏</p>
+        <p>सनातन धर्म का ज्ञान, भक्ति का मार्ग</p>
+        <p class="footer-mantra">ॐ शान्तिः शान्तिः शान्तिः</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
