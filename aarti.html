@@ -4,7 +4,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600;800&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/premium.css">
 <script src="js/premium.js" defer></script>
-</head><body><nav class="navbar">
+<style id="aarti-text-style">
+.aarti-jump{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.2rem 0 2rem}
+.aarti-chip{display:inline-block;text-decoration:none;background:#fff6e2;border:1px solid #efd7b1;color:#8a390d;border-radius:999px;padding:.55rem 1rem;font-size:.95rem;line-height:1.4}
+.aarti-chip:hover,.aarti-chip:focus-visible{background:#ffefd0}
+.aarti-text{background:linear-gradient(180deg,#fffdf7,#fff8ea);border:1px solid #efd7b1;border-radius:18px;box-shadow:0 6px 22px rgba(120,72,20,.08);padding:2rem 1.6rem;margin:0 0 2rem;scroll-margin-top:110px;text-align:center}
+.aarti-head{display:flex;align-items:center;justify-content:center;gap:.9rem;padding-bottom:1.1rem;margin-bottom:1.3rem;border-bottom:1px solid #f1cc91}
+.aarti-om{font-family:var(--font-sanskrit);font-size:2.2rem;color:var(--primary-saffron);line-height:1}
+.aarti-head-txt{text-align:left}
+.aarti-brand{margin:0;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#a98a63}
+.aarti-head-txt h3{margin:.1rem 0 .15rem;font-family:var(--font-sanskrit);font-size:1.55rem;color:var(--primary-saffron)}
+.aarti-open{margin:0;font-size:.95rem;color:#7a5a35}
+.aarti-body p.v{margin:0 0 .55rem;font-family:var(--font-sanskrit);font-size:1.12rem;line-height:2;color:#3f2d1c}
+.aarti-body p.v-label{margin:1.2rem 0 .6rem;font-size:.9rem;letter-spacing:.06em;color:#a4671f;font-weight:600}
+.aarti-body div.v-gap{height:.6rem}
+.aarti-src{margin:1.3rem 0 0;font-size:.82rem;color:#9a8264}
+@media(max-width:600px){.aarti-text{padding:1.4rem 1.1rem}.aarti-body p.v{font-size:1.05rem;line-height:1.95}.aarti-head{flex-direction:column;gap:.4rem}.aarti-head-txt{text-align:center}}
+</style></head><body><nav class="navbar">
 <div class="nav-container">
 <div class="nav-logo">
 <span class="om-symbol">ॐ</span>
@@ -14,7 +30,6 @@
 <a class="nav-link" href="index.html">गृह</a>
 <a class="nav-link" href="panchang.html">पंचांग</a>
 <a class="nav-link active" href="pooja.html">पूजा विधि</a>
-<a class="nav-link" href="mantra.html">मंत्र संग्रह</a>
 <a class="nav-link" href="aarti.html">आरती</a>
 <a class="nav-link" href="granth.html">ग्रंथ</a>
 <a class="nav-link" href="about.html">परिचय</a>
@@ -25,4 +40,248 @@
 <span></span>
 </div>
 </div>
-</nav><main class="container"><div class="preview-status">सामग्री का पूर्वावलोकन · दिए हुए पुस्तक-पेज। जहाँ पन्ने नहीं मिले हैं, वहाँ कोई पाठ अपने से नहीं जोड़ा गया है।</div><div class="page-header"><h1>आरती संग्रह</h1><p>चार आरतियाँ मूल पेज के रूप में। पेज खोलकर बड़ा करके पढ़ सकते हैं।</p></div><div class="source-list"><article class="source-topic"><h3>श्री गणेशजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti1" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री लक्ष्मीजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti2" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री जगदीशजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti3" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री शिवजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti4" type="button">पेज पढ़ें · 1 चित्र</button></article></div><section class="source-reader" hidden="" id="sourceReader"><h2 id="sourceTitle"></h2><p class="source-note" id="sourceNote"></p><div class="reader-controls"><button id="prevPage" type="button">← पिछला</button><span aria-live="polite" id="pageCount"></span><button id="nextPage" type="button">अगला →</button><button aria-pressed="false" id="zoomPage" type="button">बड़ा करके पढ़ें</button></div><p id="loadStatus" role="status"></p><div class="scan-zoom" id="scanFrame"><img alt="" id="sourceImage"/></div><a id="sourceLink" rel="noopener noreferrer" target="_blank">Drive में मूल पेज खोलें ↗</a></section><a href="index.html#sections">सभी सेक्शन देखें →</a></main><footer class="footer"><p>ॐ BrahmTatva</p><p>संरचना का पूर्वावलोकन</p></footer><script src="js/main.js"></script><script src="source-reader.js"></script></body></html>
+</nav><main class="container">
+<div class="preview-status">पूर्वावलोकन · आरती का पाठ दिए हुए मूल पुस्तक-पृष्ठों से लिया गया है। कोई पाठ अपने से नहीं जोड़ा गया।</div>
+<div class="page-header"><h1>आरती संग्रह</h1><p>आरती का पाठ साइट के अपने रूप में, और पहले दी गई चार आरतियाँ मूल पेज के रूप में।</p></div>
+<nav class="aarti-jump" aria-label="आरती चुनें"><a class="aarti-chip" href="#aarti-shiv">श्री शिवजी की आरती · हर जय गिरिजाधीशा</a><a class="aarti-chip" href="#aarti-hanuman">श्री हनुमान जी · आरती कीजै हनुमान लला की, दुष्ट दलन रघुनाथ कला की</a><a class="aarti-chip" href="#aarti-saraswati">श्री सरस्वती माता जी · जय सरस्वती माता ,जय जय हे सरस्वती माता</a><a class="aarti-chip" href="#aarti-satyanarayan">श्री सत्यनारायण जी · ॐ जय लक्ष्मी रमणा, श्री लक्ष्मी रमणा</a><a class="aarti-chip" href="#aarti-ambe">श्री अम्बे माता जी · ॐ जय अम्बे गौरी, मैया जय श्यामा गौरी</a></nav>
+<section aria-label="आरती पाठ">
+<article class="aarti-text" id="aarti-shiv">
+<div class="aarti-head"><span class="aarti-om" aria-hidden="true">ॐ</span><div class="aarti-head-txt"><p class="aarti-brand">BrahmTatva</p><h3>श्री शिवजी की आरती</h3><p class="aarti-open">हर जय गिरिजाधीशा</p></div></div>
+<div class="aarti-body">
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">कैलासे गिरिशिखरे कल्पद्रुमविपिने।</p>
+<p class="v">गुञ्जति मधुकरपुञ्जे कुञ्जवने गहने॥</p>
+<p class="v">कोकिलकूजित खेलत हंसावन ललिता।</p>
+<p class="v">रचयति कलाकलापं नृत्यति मुदसहिता ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">तस्मिंल्ललितसुदेशे शाला मणिरचिता।</p>
+<p class="v">तन्मध्ये हरनिकटे गौरी मुदसहिता॥</p>
+<p class="v">क्रीडा रचयति भूषारचित निजमीशम्।</p>
+<p class="v">इन्द्रादिक सुर सेवत नामयते शीशम् ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">बिबुधबधू बहु नृत्यत नामयते मुदसहिता।</p>
+<p class="v">किन्नर गायन कुरुते सप्त स्वर सहिता॥</p>
+<p class="v">धिनकत थै थे धिनकत मृदंग वादयते।</p>
+<p class="v">क्रण क्रण ललिता वेणुं मधुरं नाटयते॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">रण रण चरणे रचयति नुपुरमुज्ज्वलिता।</p>
+<p class="v">चक्रावर्ते भ्रमयति कुरुते तां धिक तां॥</p>
+<p class="v">तां तां लुप चुप तां तां डमरू वादयते।</p>
+<p class="v">अंगुष्ठांगुलिनादं लासकतां कुरुते ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">कर्पूरद्युतिगौरे पंचाननसहितम्।</p>
+<p class="v">त्रिनयनशशिधरमौलिं विषधरकण्ठयुतम्॥</p>
+<p class="v">सुन्दरजटाकलापं पावकयुतभालम्।</p>
+<p class="v">डमरुत्रिशूलपिनाकं करधृतनृकपालम् ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">मुण्डे रचयति माला पन्नगमुपवीतम्।</p>
+<p class="v">वामविभागे गिरिजारूपं अतिललितम्॥</p>
+<p class="v">सुदरसकलशरीरं कृतभस्माभरणम्।</p>
+<p class="v">इति वृषभध्वजरूपं तापयहरणं ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">शंखनिनादं कृत्वा झल्लरि नादयते।</p>
+<p class="v">नीराजयते ब्रह्मा वेदऋचां पठते॥</p>
+<p class="v">अतिमृदुचरणसरोजं हृत्कमले धृत्वा।</p>
+<p class="v">अवलोकयति महेश ईशं अभिनत्वा॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+<div class="v-gap"></div>
+<p class="v">ध्यान आरति समये हृदये अति कृत्वा।</p>
+<p class="v">रामस्मृतजनाथ ईशं अभिनत्वा॥</p>
+<p class="v">संगतिमेवं प्रतिदिन पठनं यः कुरुते।</p>
+<p class="v">शिवसायुज्यं गच्छति भक्त्या यः श्रृणुते ॥</p>
+<p class="v">हर जय गिरिजाधीशा।</p>
+</div>
+<p class="aarti-src">पाठ दिए हुए मूल पुस्तक-पृष्ठों से जैसा है वैसा लिखा गया है।</p>
+</article>
+<article class="aarti-text" id="aarti-hanuman">
+<div class="aarti-head"><span class="aarti-om" aria-hidden="true">ॐ</span><div class="aarti-head-txt"><p class="aarti-brand">BrahmTatva</p><h3>श्री हनुमान जी</h3><p class="aarti-open">आरती कीजै हनुमान लला की, दुष्ट दलन रघुनाथ कला की</p></div></div>
+<div class="aarti-body">
+<p class="v-label">श्लोक</p>
+<p class="v">मनोजवं मारुत तुल्यवेगं,जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।</p>
+<p class="v">वातात्मजं वानरयूथ मुख्यं, श्रीरामदूतं शरणं प्रपद्ये ॥</p>
+<div class="v-gap"></div>
+<p class="v-label">आरती</p>
+<p class="v">आरती कीजै हनुमान लला की, दुष्ट दलन रघुनाथ कला की।</p>
+<p class="v">जाके बल से गिरिवर कांपे, रोग दोष जाके निकट न झांके।</p>
+<p class="v">आरती कीजै हनुमान लला की दुष्ट दलन रघुनाथ कला की।</p>
+<div class="v-gap"></div>
+<p class="v">अंजनि पुत्र महा बलदायी, संतन के प्रभु सदा सहायी।</p>
+<p class="v">दे बीरा रघुनाथ पठाये, लंका जारि सिया सुधि लाये ॥</p>
+<p class="v">आरती कीजै हनुमान लला की दुष्ट दलन रघुनाथ कला की।</p>
+<div class="v-gap"></div>
+<p class="v">लंका सो कोटि समुद्र सी खाई, जात पवनसुत बार न लाई ।</p>
+<p class="v">लंका जारि असुर संहारे, सिया रामजी के काज संवारे ।</p>
+<p class="v">आरती कीजै हनुमान लला की दुष्ट दलन रघुनाथ कला की।</p>
+<div class="v-gap"></div>
+<p class="v">लक्ष्मण मूर्छित पड़े सकारे, आनि संजीवन प्राण उबारे ।</p>
+<p class="v">पैठि पाताल तोरि जम करे, अहिरावन की भुजा उखारे ।</p>
+<p class="v">आरती कीजै हनुमान लला की दुष्ट दलन रघुनाथ कला की।</p>
+<div class="v-gap"></div>
+<p class="v">बाँये भुजा असुरदल मारे, दाहिने भुजा संत जन तारे ।</p>
+<p class="v">सुर नर मुनि आरति उतारें, जय जय जय हनुमान उचारें ॥</p>
+<p class="v">आरती कीजै हनुमान लला की दुष्ट दलन रघुनाथ कला की।</p>
+<div class="v-gap"></div>
+<p class="v">कंचन थार कपूर लौ छाई, आरती करती अंजना माई ।</p>
+<p class="v">जो हनुमान जी की आरती गावे, बसि वैकुण्ठ परम पद पावे ॥</p>
+<p class="v">आरती कीजै हनुमान लला की। दुष्ट दलन रघुनाथ कला की॥</p>
+</div>
+<p class="aarti-src">पाठ दिए हुए मूल पुस्तक-पृष्ठों से जैसा है वैसा लिखा गया है।</p>
+</article>
+<article class="aarti-text" id="aarti-saraswati">
+<div class="aarti-head"><span class="aarti-om" aria-hidden="true">ॐ</span><div class="aarti-head-txt"><p class="aarti-brand">BrahmTatva</p><h3>श्री सरस्वती माता जी</h3><p class="aarti-open">जय सरस्वती माता ,जय जय हे सरस्वती माता</p></div></div>
+<div class="aarti-body">
+<p class="v-label">श्लोक</p>
+<p class="v">कज्जल पूरित लोचन भारे, स्तन युग शोभित मुक्त हारे ।</p>
+<p class="v">वीणा पुस्तक रंजित हस्ते, भगवती भारती देवी नमस्ते॥</p>
+<div class="v-gap"></div>
+<p class="v-label">आरती</p>
+<p class="v">जय सरस्वती माता ,जय जय हे सरस्वती माता ।</p>
+<p class="v">दुगुण वैभव शालिनी ,त्रिभुवन विख्याता॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">चंद्रवदनि पदमासिनी , घुति मंगलकारी ।</p>
+<p class="v">सोहें शुभ हंस सवारी,अतुल तेजधारी ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">बायें कर में वीणा ,दायें कर में माला ।</p>
+<p class="v">शीश मुकुट मणी सोहें ,गल मोतियन माला ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">देवी शरण जो आयें ,उनका उद्धार किया ।</p>
+<p class="v">पैठी मंथरा दासी, रावण संहार किया ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">विद्या ज्ञान प्रदायिनी , ज्ञान प्रकाश भरो ।</p>
+<p class="v">मोह और अज्ञान तिमिर का जग से नाश करो ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">धुप ,दिप फल मेवा माँ स्वीकार करो ।</p>
+<p class="v">ज्ञानचक्षु दे माता , भव से उद्धार करो ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">माँ सरस्वती जी की आरती जो कोई नर गावें।</p>
+<p class="v">हितकारी ,सुखकारी ज्ञान भक्ती पावें ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">जय सरस्वती माता ,जय जय हे सरस्वती माता ।</p>
+<p class="v">सदगुण वैभव शालिनी ,त्रिभुवन विख्याता ॥</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v">बिन मांगे मोती मिले मांगे मिले ना भीख।</p>
+<p class="v">जय सरस्वती माता।</p>
+<div class="v-gap"></div>
+<p class="v-label">श्री सरस्वती प्रार्थना</p>
+<p class="v">या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता</p>
+<p class="v">वीणावरदण्डमण्डितकरा या श्वेतपद्मासना।</p>
+<p class="v">या ब्रह्माच्युत शंकरप्रभृतिभि देवैः सदा</p>
+<p class="v">वन्दिता सा मां पातु सरस्वती भगवती निःशेषजाड्यापहा ॥१॥</p>
+</div>
+<p class="aarti-src">पाठ दिए हुए मूल पुस्तक-पृष्ठों से जैसा है वैसा लिखा गया है।</p>
+</article>
+<article class="aarti-text" id="aarti-satyanarayan">
+<div class="aarti-head"><span class="aarti-om" aria-hidden="true">ॐ</span><div class="aarti-head-txt"><p class="aarti-brand">BrahmTatva</p><h3>श्री सत्यनारायण जी</h3><p class="aarti-open">ॐ जय लक्ष्मी रमणा, श्री लक्ष्मी रमणा</p></div></div>
+<div class="aarti-body">
+<p class="v">ॐ जय लक्ष्मी रमणा, श्री लक्ष्मी रमणा।</p>
+<p class="v">सत्यनारायण स्वामी जन-पातक-हरणा॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">रत्नजटित सिंहासन अद्भुत छबि राजै।</p>
+<p class="v">नारद करत निराजन घंटा ध्वनि बाजै॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">प्रकट भये कलि कारण, द्विज को दरस दियो।</p>
+<p class="v">बूढ़े ब्राह्मण बनकर कंचन-महल कियो॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">दुर्बल भील कठारो, जिनपर कृपा करी।</p>
+<p class="v">चन्द्रचूड़ एक राजा, जिनकी बिपति हरी॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">वैश्य मनोरथ पायो, श्रद्धा तज दीन्हीं।</p>
+<p class="v">सो फल भोग्यो प्रभुजी फिर अस्तुति कीन्हीं॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">भाव-भक्ति के कारण छिन-छिन रूप धरयो।</p>
+<p class="v">श्रद्धा धारण कीनी, तिनको काज सरयो॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">ग्वाल-बाल सँग राजा वन में भक्ति करी।</p>
+<p class="v">मनवांछित फल दीन्हों दीनदयालु हरी॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">चढ़त प्रसाद सवायो कदलीफल, मेवा।</p>
+<p class="v">धूप-दीप-तुलसी से राजी सत्यदेवा॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+<div class="v-gap"></div>
+<p class="v">श्री सत्यनारायण जी की आरती जो कोई नर गावै।</p>
+<p class="v">तन-मन-सुख-सम्पत्ति मन-वांछित फल पावै॥</p>
+<p class="v">ॐ जय लक्ष्मी रमणा</p>
+</div>
+<p class="aarti-src">पाठ दिए हुए मूल पुस्तक-पृष्ठों से जैसा है वैसा लिखा गया है।</p>
+</article>
+<article class="aarti-text" id="aarti-ambe">
+<div class="aarti-head"><span class="aarti-om" aria-hidden="true">ॐ</span><div class="aarti-head-txt"><p class="aarti-brand">BrahmTatva</p><h3>श्री अम्बे माता जी</h3><p class="aarti-open">ॐ जय अम्बे गौरी, मैया जय श्यामा गौरी</p></div></div>
+<div class="aarti-body">
+<p class="v-label">श्लोक</p>
+<p class="v">सर्वमंगल मांगल्ये , शिवे सर्वार्थसाधिके ।</p>
+<p class="v">शरण्ये त्र्यम्बिके गौरी , नारायणी नमोऽस्तुते ॥</p>
+<div class="v-gap"></div>
+<p class="v-label">आरती</p>
+<p class="v">ॐ जय अम्बे गौरी, मैया जय श्यामा गौरी</p>
+<p class="v">तुम को निस दिन ध्यावत, मैयाजी को निस दिन ध्यावत,</p>
+<p class="v">हरि ब्रह्मा शिव री ॥ ॐ जय अम्बे गौरी॥</p>
+<div class="v-gap"></div>
+<p class="v">माँग सिन्दूर विराजत, टीको मृग मद को।</p>
+<p class="v">मैया टीको मृगमद को,</p>
+<p class="v">उज्ज्वल से दोउ नैना, चन्द्रवदन नीको ॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">कनक समान कलेवर, रक्ताम्बर साजे।</p>
+<p class="v">मैया रक्ताम्बर साजे</p>
+<p class="v">रक्त पुष्प गल माला, कण्ठन पर साजे॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">केहरि वाहन राजत, खड्ग खपर धारी।</p>
+<p class="v">मैया खड्ग खपर धारी</p>
+<p class="v">सुर-नर-मुनि-जन सेवत, तिनके दुख हारी॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">कानन कुण्डल शोभित, नासाग्रे मोती।</p>
+<p class="v">मैया नासाग्रे मोती</p>
+<p class="v">कोटिक चन्द्र दिवाकर, सम राजत ज्योति॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">शुम्भ निशुम्भ बिदारे, महिषासुर घाती।</p>
+<p class="v">मैया महिषासुर घाती</p>
+<p class="v">धूम्र विलोचन नैना, निशदिन मदमाती॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">चण्ड मुण्ड संहारे, शोणित बीज हरे। मैया शोणित बीज हरे</p>
+<p class="v">मधु कैटभ दोउ मारे, सुर भयहीन करे॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">ब्राह्मणी रुद्राणी, तुम कमला रानी। मैया तुम कमला रानी</p>
+<p class="v">आगम निगम बखानी, तुम शिव पटरानी॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">चौसठ योगिनि गावत, नृत्य करत भैरों। मैया नृत्य करत भैरों</p>
+<p class="v">बाजत ताल मृदंग और बाजत डमरू॥</p>
+<p class="v">ॐ जय अम्बे गौरी</p>
+<div class="v-gap"></div>
+<p class="v">तुम हो जग की माता, तुम ही हो भर्ता। मैया तुम ही हो भर्ता</p>
+<p class="v">भक्तन की दुख हर्ता, सुख सम्पति कर्ता॥</p>
+</div>
+<p class="aarti-src">पाठ दिए हुए मूल पुस्तक-पृष्ठों से जैसा है वैसा लिखा गया है।</p>
+</article>
+</section>
+<div class="structure-section" id="mool-pages"><h2>मूल पेज के रूप में</h2><p>पहले दी गई चार आरतियाँ जैसी पुस्तक में छपी हैं, वैसी ही पेज-चित्र के रूप में। पेज खोलकर बड़ा करके पढ़ सकते हैं।</p><div class="source-list"><article class="source-topic"><h3>श्री गणेशजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti1" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री लक्ष्मीजी की आरती</h3><p>दिए गए मूल पेज का चित्र।</p><button data-source="aarti2" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री जगदीशजी की आरती</h3><p>दिए हुए मूल पेज का चित्र।</p><button data-source="aarti3" type="button">पेज पढ़ें · 1 चित्र</button></article><article class="source-topic"><h3>श्री शिवजी की आरती</h3><p>दिए हुए मूल पेज का चित्र।</p><button data-source="aarti4" type="button">पेज पढ़ें · 1 चित्र</button></article></div></div>
+<section class="source-reader" hidden id="sourceReader"><h2 id="sourceTitle"></h2><p class="source-note" id="sourceNote"></p><div class="reader-controls"><button id="prevPage" type="button">← पिछला</button><span aria-live="polite" id="pageCount"></span><button id="nextPage" type="button">अगला →</button><button aria-pressed="false" id="zoomPage" type="button">बड़ा करके पढ़ें</button></div><p id="loadStatus" role="status"></p><div class="scan-zoom" id="scanFrame"><img alt="" id="sourceImage"/></div><a id="sourceLink" rel="noopener noreferrer" target="_blank">Drive में मूल पेज खोलें ↗</a></section>
+<a href="index.html#sections">सभी सेक्शन देखें →</a>
+</main><footer class="footer"><p>ॐ BrahmTatva</p><p>संरचना का पूर्वावलोकन</p></footer><script src="js/main.js"></script><script src="source-reader.js"></script></body></html>
