@@ -803,7 +803,6 @@
                 <a href="index.html" class="nav-link">गृह</a>
                 <a href="panchang.html" class="nav-link">पंचांग</a>
                 <a href="pooja.html" class="nav-link">पूजा विधि</a>
-                <a href="mantra.html" class="nav-link">मंत्र संग्रह</a>
                 <a href="aarti.html" class="nav-link">आरती</a>
                 <a href="granth.html" class="nav-link active">ग्रंथ</a>
                 <a href="about.html" class="nav-link">परिचय</a>
@@ -825,17 +824,14 @@
     <div class="granth-hero">
         <span class="hero-om">ॐ</span>
         <h1 class="hero-title"><span>डिजिटल ग्रंथालय</span></h1>
-        <p class="hero-sub">प्रकाशित ग्रंथ सूची • 11 ग्रंथों के PDF उपलब्ध हैं</p>
+        <p class="hero-sub">प्रकाशित ग्रंथ सूची • <span id="heroCount">11</span> ग्रंथों के PDF उपलब्ध हैं</p>
         <div class="hero-divider"></div>
     </div>
 
     <!-- STATS BAR -->
     <div class="stats-bar" id="statsBar">
         <div class="stat-item"><span>ग्रंथ</span> <span id="totalCount">0</span> ग्रंथ</div>
-        <div class="stat-item"><span>ॐ</span> वेद</div>
-        <div class="stat-item"><span>वेद</span> उपनिषद</div>
-        <div class="stat-item"><span>ॐ</span> पुराण</div>
-        <div class="stat-item"><span>ॐ</span> स्मृति</div>
+        <div class="stat-item">PDF Google Drive में खुलते हैं</div>
     </div>
 
     <!-- SEARCH + FILTER -->
@@ -843,7 +839,7 @@
         <div class="search-wrap">
             <div class="search-input-wrap">
                 
-                <input type="text" id="searchInput" placeholder="ग्रंथ खोजें... जैसे गीता, रामायण, वेद">
+                <input type="text" id="searchInput" placeholder="ग्रंथ खोजें... जैसे यज्ञ दीपिका, कालभैरव अष्टक">
             </div>
             <div class="filter-tabs">
                 <button class="filter-tab active" data-cat="all">सभी</button>
@@ -854,6 +850,7 @@
                 <button class="filter-tab" data-cat="ramayana">रामायण</button>
                 <button class="filter-tab" data-cat="smriti">स्मृति</button> <button class="filter-tab" data-cat="karmkand">कर्मकांड</button>
                 <button class="filter-tab" data-cat="stotra">स्तोत्र</button>
+                <button class="filter-tab" data-cat="jyotish">ज्योतिष</button>
                 <button class="filter-tab" data-cat="other">अन्य</button>
             </div>
         </div>
@@ -923,11 +920,8 @@
         <!-- EMPTY STATE -->
         <div class="empty-state" id="emptyState">
             <div class="empty-icon">ग्रंथ</div>
-            <h3>ग्रंथालय खाली है</h3>
-            <p style="margin-top:0.5rem; font-size:0.9rem;">Admin Panel से ग्रंथ जोड़ें या नीचे दिए sample ग्रंथ लोड करें।</p>
-            <button onclick="loadSamples()" style="margin-top:1rem; background:linear-gradient(135deg,#FF9933,#FFD700); color:white; border:none; padding:0.7rem 1.5rem; border-radius:20px; font-size:0.9rem; font-weight:700; cursor:pointer; font-family:inherit;">
-                ॐ Sample ग्रंथ लोड करें
-            </button>
+            <h3>ग्रंथ सूची अभी जोड़ी जा रही है</h3>
+            <p style="margin-top:0.5rem; font-size:0.9rem;">जो ग्रंथ पढ़ने के लिए उपलब्ध होंगे, वही यहाँ दिखेंगे।</p>
         </div>
 
     </main>
@@ -985,6 +979,7 @@
         smriti:    { label: 'स्मृति',  emoji: '⚖️', color: '#d35400' },
         karmkand:  { label: 'कर्मकांड',  emoji: '🪔', color: '#b34700' },
         stotra:    { label: 'स्तोत्र', emoji: '🎵', color: '#16a085' },
+        jyotish:   { label: 'ज्योतिष', emoji: 'ॐ', color: '#7d3c98' },
         other:     { label: 'अन्य',    emoji: 'ग्रंथ', color: '#7f8c8d' },
     };
 
@@ -994,8 +989,9 @@
             const response = await fetch('json/granth.json');
             if (!response.ok) throw new Error('Catalogue unavailable');
             const data = await response.json();
-            granthData = data.granths.map(g => ({id:g.id,name:g.name,category:g.cat||({'भगवद् गीता':'gita','रामचरितमानस':'ramayana','शिव पुराण':'purana','विष्णु पुराण':'purana','दुर्गा सप्तशती':'stotra','ऋग्वेद':'veda','उपनिषद':'upanishad','महाभारत':'other','रामायण':'ramayana','हनुमान चालीसा':'stotra'}[g.name]||'other'),emoji:g.emoji||"ॐ",lang:g.language,desc:g.desc||'मूल सूची की प्रविष्टि। PDF अभी उपलब्ध नहीं है।',pdf:g.pdf||'',added:g.added||'प्रकाशित सूची'}));
+            granthData = data.granths.filter(g => g.pdf).map(g => ({id:g.id,name:g.name,category:g.cat||({'भगवद् गीता':'gita','रामचरितमानस':'ramayana','शिव पुराण':'purana','विष्णु पुराण':'purana','दुर्गा सप्तशती':'stotra','ऋग्वेद':'veda','उपनिषद':'upanishad','महाभारत':'other','रामायण':'ramayana','हनुमान चालीसा':'stotra'}[g.name]||'other'),emoji:g.emoji||"ॐ",lang:g.language,desc:g.desc||g.description||'दी गई PDF।',pdf:g.pdf||'',added:g.added||'प्रकाशित सूची'}));
             render();
+            document.getElementById('heroCount').textContent = granthData.length;
             document.getElementById('adminToggleBtn').style.display = 'none';
         } catch (e) {
             document.getElementById('granthGrid').textContent = 'ग्रंथ सूची अभी लोड नहीं हो सकी। बाद में फिर कोशिश करें।';
@@ -1083,6 +1079,14 @@
         // Update counts
         document.getElementById('totalCount').textContent = granthData.length;
         document.getElementById('countBadge').textContent = filtered.length;
+
+        // Hide category tabs that have nothing in them
+        document.querySelectorAll('.filter-tab').forEach(function (btn) {
+            var cat = btn.dataset.cat;
+            if (cat === 'all') { return; }
+            var n = granthData.filter(function (g) { return g.category === cat; }).length;
+            btn.style.display = n ? '' : 'none';
+        });
 
         // Empty state
         if (granthData.length === 0) {
@@ -1201,48 +1205,6 @@
     document.addEventListener('keydown', e => {
         if (e.key === 'Escape') closeModalDirect();
     });
-
-    // ── Load Sample Data ──
-    function loadSamples() {
-        const samples = [
-            {
-                id: 1001, name: 'श्रीमद्भगवद्गीता', name_en: 'Bhagavad Gita',
-                category: 'gita', emoji: 'ॐ',
-                pdf: 'https://www.holybooks.com/wp-content/uploads/Bhagavad-Gita-As-It-Is.pdf',
-                pages: '700+', lang: 'संस्कृत/हिंदी',
-                desc: 'महाभारत के भीष्म पर्व का अंश — भगवान श्रीकृष्ण द्वारा अर्जुन को दिया गया दिव्य ज्ञान।',
-                added: '01/04/2026'
-            },
-            {
-                id: 1002, name: 'ऋग्वेद', name_en: 'Rigveda',
-                category: 'veda', emoji: 'ॐ',
-                pdf: 'https://www.holybooks.com/wp-content/uploads/Rig-Veda.pdf',
-                pages: '1000+', lang: 'संस्कृत',
-                desc: 'मानव इतिहास का सबसे प्राचीन ग्रंथ — देवताओं की स्तुति के दस मंडल।',
-                added: '01/04/2026'
-            },
-            {
-                id: 1003, name: 'श्रीमद्भागवत पुराण', name_en: 'Srimad Bhagavatam',
-                category: 'purana', emoji: 'ॐ',
-                pdf: 'https://ia801600.us.archive.org/27/items/SrimadBhagavatamAllCantosWithSanskritText/SrimadBhagavatam_AllCantos.pdf',
-                pages: '2500+', lang: 'संस्कृत/हिंदी',
-                desc: 'भगवान श्रीकृष्ण की लीलाओं का वर्णन। बारह स्कंधों में विभाजित महान पुराण।',
-                added: '01/04/2026'
-            },
-            {
-                id: 1004, name: 'विवेकचूडामणि', name_en: 'Vivekachudamani',
-                category: 'stotra', emoji: '💎',
-                pdf: 'https://www.holybooks.com/wp-content/uploads/Vivekachudamani.pdf',
-                pages: '580', lang: 'संस्कृत',
-                desc: 'आदि शंकराचार्य रचित अद्वैत वेदान्त का अनमोल रत्न — आत्मबोध का मार्ग।',
-                added: '01/04/2026'
-            },
-        ];
-        granthData = samples;
-        saveData();
-        render();
-        showToast('ॐ Sample ग्रंथ लोड हो गए!');
-    }
 
     // ── INIT ──
     loadData();
